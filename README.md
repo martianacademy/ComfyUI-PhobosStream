@@ -6,7 +6,7 @@
 [![Colab Demo](https://img.shields.io/badge/Colab-MiniMax--H3_Free_T4-1E293B?logo=googlecolab&logoColor=38BDF8)](https://colab.research.google.com/github/martianacademy/phobos-stream/blob/main/notebooks/MiniMax_H3_Free_T4_PhobosStream.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**ComfyUI-PhobosStream (`v1.1.2`)** is a standalone **Zero-RAM & Zero-VRAM block-streaming extension for ComfyUI** powered by [**PhobosStream**](https://github.com/martianacademy/phobos-stream) — running **`22B–33B+` (`14 GB–68 GB+`)** `.safetensors` and `.gguf` pipelines (**`LTX-2.5 22B` + `Gemma-4 12B`**, **`FLUX.2 [dev] 32B`**, **`Wan2.2-A14B` `57.2 GB` Dual-Expert MoE**, **`MiniMax-H3 33B` Video+Audio**, **`HunyuanVideo-13B`**, **`Wan2.1-14B`**) inside **`1.8–6.6 GiB` Peak VRAM** and **`~1.0–1.6 GiB` Host Heap RAM** with zero `ComfyUI-GGUF` dependency.
+**ComfyUI-PhobosStream (`v1.1.3`)** is a standalone **Zero-RAM & Zero-VRAM block-streaming extension for ComfyUI** powered by [**PhobosStream**](https://github.com/martianacademy/phobos-stream) — running **`22B–33B+` (`14 GB–68 GB+`)** `.safetensors` and `.gguf` pipelines (**`LTX-2.5 22B` + `Gemma-4 12B`**, **`FLUX.2 [dev] 32B`**, **`Wan2.2-A14B` `57.2 GB` Dual-Expert MoE**, **`MiniMax-H3 33B` Video+Audio**, **`HunyuanVideo-13B`**, **`Wan2.1-14B`**) inside **`1.8–6.6 GiB` Peak VRAM** and **`~1.0–1.6 GiB` Host Heap RAM** with zero `ComfyUI-GGUF` dependency.
 
 ---
 
@@ -50,7 +50,7 @@
 
 ---
 
-## 🏛️ System Architecture (`v1.1.2`)
+## 🏛️ System Architecture (`v1.1.3`)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/martianacademy/ComfyUI-PhobosStream/main/assets/architecture.png" width="100%" alt="PhobosStream Execution Architecture and Memory Benchmarks" />
